@@ -31,8 +31,8 @@
 				<xr:Item xsi:type="xr:MDObjectRef">DataProcessor.ИмпортВопросовИзMicrosoftExcel</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">DataProcessor.НазначениеТестовСотрудникам</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">DataProcessor.КонструкторТестов</xr:Item>
-				<xr:Item xsi:type="xr:MDObjectRef">1f16b8ef-5796-4f53-9d83-1fa3fe457d27</xr:Item>
-				<xr:Item xsi:type="xr:MDObjectRef">0d89e9c8-e6ff-4160-bbbd-a3ea29849d6a</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">DataProcessor.ГенерацияТестовИзФайла</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">DataProcessor.МассоваяГенерацияВопросов</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects/>

@@ -1,0 +1,781 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<VerticalScroll>useIfNecessary</VerticalScroll>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<ChildItems>
+		<UsualGroup name="ГруппаОбщая" id="46">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа общая</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа общая</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>AlwaysHorizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаОбщаяРасширеннаяПодсказка" id="47"/>
+			<ChildItems>
+				<UsualGroup name="ГруппаСписокПользователей" id="44">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа список пользователей</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа список пользователей</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Width>60</Width>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаСписокПользователейРасширеннаяПодсказка" id="45"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаНастройкиСписка" id="722">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа настройки списка</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа настройки списка</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ExtendedTooltip name="ГруппаНастройкиСпискаРасширеннаяПодсказка" id="723"/>
+						</UsualGroup>
+						<Table name="СписокПользователей" id="3">
+							<ReadOnly>true</ReadOnly>
+							<ChoiceMode>true</ChoiceMode>
+							<HorizontalLines>false</HorizontalLines>
+							<VerticalLines>false</VerticalLines>
+							<EnableStartDrag>true</EnableStartDrag>
+							<DataPath>СписокПользователей</DataPath>
+							<RowPictureDataPath>~СписокПользователей.DefaultPicture</RowPictureDataPath>
+							<AutoRefresh>false</AutoRefresh>
+							<AutoRefreshPeriod>60</AutoRefreshPeriod>
+							<Period>
+								<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+								<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+								<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+							</Period>
+							<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+							<RestoreCurrentRow>false</RestoreCurrentRow>
+							<TopLevelParent xsi:nil="true"/>
+							<ShowRoot>true</ShowRoot>
+							<AllowRootChoice>false</AllowRootChoice>
+							<UpdateOnDataChange>Auto</UpdateOnDataChange>
+							<UserSettingsGroup>ГруппаНастройкиСписка</UserSettingsGroup>
+							<AllowGettingCurrentRowURL>true</AllowGettingCurrentRowURL>
+							<ContextMenu name="СписокПользователейКонтекстноеМеню" id="4"/>
+							<AutoCommandBar name="СписокПользователейКоманднаяПанель" id="5"/>
+							<ExtendedTooltip name="СписокПользователейРасширеннаяПодсказка" id="6"/>
+							<SearchStringAddition name="СписокПользователейСтрокаПоиска" id="7">
+								<AdditionSource>
+									<Item>СписокПользователей</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="СписокПользователейСтрокаПоискаКонтекстноеМеню" id="8"/>
+								<ExtendedTooltip name="СписокПользователейСтрокаПоискаРасширеннаяПодсказка" id="9"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="СписокПользователейСостояниеПросмотра" id="10">
+								<AdditionSource>
+									<Item>СписокПользователей</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="СписокПользователейСостояниеПросмотраКонтекстноеМеню" id="11"/>
+								<ExtendedTooltip name="СписокПользователейСостояниеПросмотраРасширеннаяПодсказка" id="12"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="СписокПользователейУправлениеПоиском" id="13">
+								<AdditionSource>
+									<Item>СписокПользователей</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="СписокПользователейУправлениеПоискомКонтекстноеМеню" id="14"/>
+								<ExtendedTooltip name="СписокПользователейУправлениеПоискомРасширеннаяПодсказка" id="15"/>
+							</SearchControlAddition>
+							<Events>
+								<Event name="OnActivateRow">СписокПользователейПриАктивизацииСтроки</Event>
+							</Events>
+							<ChildItems>
+								<LabelField name="СписокПользователейПериод" id="719">
+									<DataPath>СписокПользователей.Период</DataPath>
+									<ContextMenu name="СписокПользователейПериодКонтекстноеМеню" id="720"/>
+									<ExtendedTooltip name="СписокПользователейПериодРасширеннаяПодсказка" id="721"/>
+								</LabelField>
+								<LabelField name="СписокПользователейСотрудник" id="36">
+									<DataPath>СписокПользователей.Сотрудник</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="СписокПользователейСотрудникКонтекстноеМеню" id="37"/>
+									<ExtendedTooltip name="СписокПользователейСотрудникРасширеннаяПодсказка" id="38"/>
+								</LabelField>
+								<LabelField name="СписокПользователейТест" id="40">
+									<DataPath>СписокПользователей.Тест</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="СписокПользователейТестКонтекстноеМеню" id="41"/>
+									<ExtendedTooltip name="СписокПользователейТестРасширеннаяПодсказка" id="42"/>
+								</LabelField>
+								<LabelField name="СписокПользователейБлокВопросов" id="24">
+									<DataPath>СписокПользователей.БлокВопросов</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="СписокПользователейБлокВопросовКонтекстноеМеню" id="25"/>
+									<ExtendedTooltip name="СписокПользователейБлокВопросовРасширеннаяПодсказка" id="26"/>
+								</LabelField>
+								<LabelField name="СписокПользователейВерныхОтветов" id="28">
+									<DataPath>СписокПользователей.ВерныхОтветов</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="СписокПользователейВерныхОтветовКонтекстноеМеню" id="29"/>
+									<ExtendedTooltip name="СписокПользователейВерныхОтветовРасширеннаяПодсказка" id="30"/>
+								</LabelField>
+								<LabelField name="СписокПользователейВсегоВопросов" id="32">
+									<DataPath>СписокПользователей.ВсегоВопросов</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="СписокПользователейВсегоВопросовКонтекстноеМеню" id="33"/>
+									<ExtendedTooltip name="СписокПользователейВсегоВопросовРасширеннаяПодсказка" id="34"/>
+								</LabelField>
+								<LabelField name="СписокПользователейТестирование" id="148">
+									<DataPath>СписокПользователей.Тестирование</DataPath>
+									<Visible>false</Visible>
+									<ContextMenu name="СписокПользователейТестированиеКонтекстноеМеню" id="149"/>
+									<ExtendedTooltip name="СписокПользователейТестированиеРасширеннаяПодсказка" id="150"/>
+								</LabelField>
+								<CheckBoxField name="СписокПользователейТестированиеПодтвержден" id="595">
+									<DataPath>СписокПользователей.ТестированиеПодтвержден</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Подтверждено</v8:content>
+										</v8:item>
+									</Title>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="СписокПользователейТестированиеПодтвержденКонтекстноеМеню" id="596"/>
+									<ExtendedTooltip name="СписокПользователейТестированиеПодтвержденРасширеннаяПодсказка" id="597"/>
+								</CheckBoxField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="ГруппаПроверки" id="48">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа проверки</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа проверки</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Width>40</Width>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаПроверкиРасширеннаяПодсказка" id="49"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаВопросы" id="140">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа вопросы</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа вопросы</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаВопросыРасширеннаяПодсказка" id="141"/>
+							<ChildItems>
+								<UsualGroup name="ГруппаВопросовСРучнымВводом" id="183">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Вопросы с ручным вводом</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа вопросов с ручным вводом</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ExtendedTooltip name="ГруппаВопросовСРучнымВводомРасширеннаяПодсказка" id="184"/>
+									<ChildItems>
+										<Table name="ВопросыСРучнымВводом" id="54">
+											<Representation>List</Representation>
+											<CommandBarLocation>None</CommandBarLocation>
+											<HorizontalLines>false</HorizontalLines>
+											<VerticalLines>false</VerticalLines>
+											<AutoInsertNewRow>true</AutoInsertNewRow>
+											<EnableStartDrag>true</EnableStartDrag>
+											<EnableDrag>true</EnableDrag>
+											<DataPath>ВопросыСРучнымВводом</DataPath>
+											<RowFilter xsi:nil="true"/>
+											<ContextMenu name="ВопросыСРучнымВводомКонтекстноеМеню" id="55"/>
+											<AutoCommandBar name="ВопросыСРучнымВводомКоманднаяПанель" id="56"/>
+											<ExtendedTooltip name="ВопросыСРучнымВводомРасширеннаяПодсказка" id="57"/>
+											<SearchStringAddition name="ВопросыСРучнымВводомСтрокаПоиска" id="58">
+												<AdditionSource>
+													<Item>ВопросыСРучнымВводом</Item>
+													<Type>SearchStringRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="ВопросыСРучнымВводомСтрокаПоискаКонтекстноеМеню" id="59"/>
+												<ExtendedTooltip name="ВопросыСРучнымВводомСтрокаПоискаРасширеннаяПодсказка" id="60"/>
+											</SearchStringAddition>
+											<ViewStatusAddition name="ВопросыСРучнымВводомСостояниеПросмотра" id="61">
+												<AdditionSource>
+													<Item>ВопросыСРучнымВводом</Item>
+													<Type>ViewStatusRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="ВопросыСРучнымВводомСостояниеПросмотраКонтекстноеМеню" id="62"/>
+												<ExtendedTooltip name="ВопросыСРучнымВводомСостояниеПросмотраРасширеннаяПодсказка" id="63"/>
+											</ViewStatusAddition>
+											<SearchControlAddition name="ВопросыСРучнымВводомУправлениеПоиском" id="64">
+												<AdditionSource>
+													<Item>ВопросыСРучнымВводом</Item>
+													<Type>SearchControl</Type>
+												</AdditionSource>
+												<ContextMenu name="ВопросыСРучнымВводомУправлениеПоискомКонтекстноеМеню" id="65"/>
+												<ExtendedTooltip name="ВопросыСРучнымВводомУправлениеПоискомРасширеннаяПодсказка" id="66"/>
+											</SearchControlAddition>
+											<Events>
+												<Event name="Selection">ВопросыСРучнымВводомВыбор</Event>
+											</Events>
+											<ChildItems>
+												<InputField name="ВопросыСРучнымВводомВопрос" id="75">
+													<DataPath>ВопросыСРучнымВводом.Вопрос</DataPath>
+													<Visible>false</Visible>
+													<EditMode>EnterOnInput</EditMode>
+													<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+													<ContextMenu name="ВопросыСРучнымВводомВопросКонтекстноеМеню" id="76"/>
+													<ExtendedTooltip name="ВопросыСРучнымВводомВопросРасширеннаяПодсказка" id="77"/>
+												</InputField>
+												<InputField name="ВопросыСРучнымВводомТекстВопроса" id="79">
+													<DataPath>ВопросыСРучнымВводом.ТекстВопроса</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+													<ContextMenu name="ВопросыСРучнымВводомТекстВопросаКонтекстноеМеню" id="80"/>
+													<ExtendedTooltip name="ВопросыСРучнымВводомТекстВопросаРасширеннаяПодсказка" id="81"/>
+												</InputField>
+												<InputField name="ВопросыСРучнымВводомТипВопроса" id="83">
+													<DataPath>ВопросыСРучнымВводом.ТипВопроса</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+													<ContextMenu name="ВопросыСРучнымВводомТипВопросаКонтекстноеМеню" id="84"/>
+													<ExtendedTooltip name="ВопросыСРучнымВводомТипВопросаРасширеннаяПодсказка" id="85"/>
+												</InputField>
+												<InputField name="ВопросыСРучнымВводомОтветGigaChat" id="87">
+													<DataPath>ВопросыСРучнымВводом.ОтветGigaChat</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+													<ContextMenu name="ВопросыСРучнымВводомОтветGigaChatКонтекстноеМеню" id="88"/>
+													<ExtendedTooltip name="ВопросыСРучнымВводомОтветGigaChatРасширеннаяПодсказка" id="89"/>
+												</InputField>
+												<InputField name="ВопросыСРучнымВводомОтветПользователя" id="91">
+													<DataPath>ВопросыСРучнымВводом.ОтветПользователя</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+													<ContextMenu name="ВопросыСРучнымВводомОтветПользователяКонтекстноеМеню" id="92"/>
+													<ExtendedTooltip name="ВопросыСРучнымВводомОтветПользователяРасширеннаяПодсказка" id="93"/>
+												</InputField>
+												<CheckBoxField name="ВопросыСРучнымВводомРезультат" id="95">
+													<DataPath>ВопросыСРучнымВводом.Результат</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<CheckBoxType>Auto</CheckBoxType>
+													<ContextMenu name="ВопросыСРучнымВводомРезультатКонтекстноеМеню" id="96"/>
+													<ExtendedTooltip name="ВопросыСРучнымВводомРезультатРасширеннаяПодсказка" id="97"/>
+												</CheckBoxField>
+											</ChildItems>
+										</Table>
+										<Button name="ПроверитьСПомощьюGigaChat" id="216">
+											<Type>UsualButton</Type>
+											<CommandName>Form.Command.ПроверитьСПомощьюGigaChat</CommandName>
+											<ExtendedTooltip name="ПроверитьСПомощьюGigaChatРасширеннаяПодсказка" id="217"/>
+										</Button>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ГруппаВопросыСВыбором" id="185">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Вопросы с выбором</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа вопросы с выбором</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ExtendedTooltip name="ГруппаВопросыСВыборомРасширеннаяПодсказка" id="186"/>
+									<ChildItems>
+										<Table name="ВопросыСВыбором" id="99">
+											<Representation>List</Representation>
+											<CommandBarLocation>None</CommandBarLocation>
+											<HorizontalLines>false</HorizontalLines>
+											<VerticalLines>false</VerticalLines>
+											<AutoInsertNewRow>true</AutoInsertNewRow>
+											<EnableStartDrag>true</EnableStartDrag>
+											<EnableDrag>true</EnableDrag>
+											<DataPath>ВопросыСВыбором</DataPath>
+											<RowFilter xsi:nil="true"/>
+											<ContextMenu name="ВопросыСВыборомКонтекстноеМеню" id="100"/>
+											<AutoCommandBar name="ВопросыСВыборомКоманднаяПанель" id="101"/>
+											<ExtendedTooltip name="ВопросыСВыборомРасширеннаяПодсказка" id="102"/>
+											<SearchStringAddition name="ВопросыСВыборомСтрокаПоиска" id="103">
+												<AdditionSource>
+													<Item>ВопросыСВыбором</Item>
+													<Type>SearchStringRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="ВопросыСВыборомСтрокаПоискаКонтекстноеМеню" id="104"/>
+												<ExtendedTooltip name="ВопросыСВыборомСтрокаПоискаРасширеннаяПодсказка" id="105"/>
+											</SearchStringAddition>
+											<ViewStatusAddition name="ВопросыСВыборомСостояниеПросмотра" id="106">
+												<AdditionSource>
+													<Item>ВопросыСВыбором</Item>
+													<Type>ViewStatusRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="ВопросыСВыборомСостояниеПросмотраКонтекстноеМеню" id="107"/>
+												<ExtendedTooltip name="ВопросыСВыборомСостояниеПросмотраРасширеннаяПодсказка" id="108"/>
+											</ViewStatusAddition>
+											<SearchControlAddition name="ВопросыСВыборомУправлениеПоиском" id="109">
+												<AdditionSource>
+													<Item>ВопросыСВыбором</Item>
+													<Type>SearchControl</Type>
+												</AdditionSource>
+												<ContextMenu name="ВопросыСВыборомУправлениеПоискомКонтекстноеМеню" id="110"/>
+												<ExtendedTooltip name="ВопросыСВыборомУправлениеПоискомРасширеннаяПодсказка" id="111"/>
+											</SearchControlAddition>
+											<Events>
+												<Event name="Selection">ВопросыСВыборомВыбор</Event>
+											</Events>
+											<ChildItems>
+												<InputField name="ВопросыСВыборомВопрос" id="120">
+													<DataPath>ВопросыСВыбором.Вопрос</DataPath>
+													<Visible>false</Visible>
+													<EditMode>EnterOnInput</EditMode>
+													<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+													<ContextMenu name="ВопросыСВыборомВопросКонтекстноеМеню" id="121"/>
+													<ExtendedTooltip name="ВопросыСВыборомВопросРасширеннаяПодсказка" id="122"/>
+												</InputField>
+												<InputField name="ВопросыСВыборомТекстВопроса" id="124">
+													<DataPath>ВопросыСВыбором.ТекстВопроса</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+													<ContextMenu name="ВопросыСВыборомТекстВопросаКонтекстноеМеню" id="125"/>
+													<ExtendedTooltip name="ВопросыСВыборомТекстВопросаРасширеннаяПодсказка" id="126"/>
+												</InputField>
+												<InputField name="ВопросыСВыборомТипВопроса" id="128">
+													<DataPath>ВопросыСВыбором.ТипВопроса</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+													<ContextMenu name="ВопросыСВыборомТипВопросаКонтекстноеМеню" id="129"/>
+													<ExtendedTooltip name="ВопросыСВыборомТипВопросаРасширеннаяПодсказка" id="130"/>
+												</InputField>
+												<InputField name="ВопросыСВыборомОтветПользователя" id="132">
+													<DataPath>ВопросыСВыбором.ОтветПользователя</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+													<ContextMenu name="ВопросыСВыборомОтветПользователяКонтекстноеМеню" id="133"/>
+													<ExtendedTooltip name="ВопросыСВыборомОтветПользователяРасширеннаяПодсказка" id="134"/>
+												</InputField>
+												<CheckBoxField name="ВопросыСВыборомРезультат" id="136">
+													<DataPath>ВопросыСВыбором.Результат</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<CheckBoxType>Auto</CheckBoxType>
+													<ContextMenu name="ВопросыСВыборомРезультатКонтекстноеМеню" id="137"/>
+													<ExtendedTooltip name="ВопросыСВыборомРезультатРасширеннаяПодсказка" id="138"/>
+												</CheckBoxField>
+											</ChildItems>
+										</Table>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаКнопки" id="142">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа кнопки</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа кнопки</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаКнопкиРасширеннаяПодсказка" id="143"/>
+							<ChildItems>
+								<Button name="СохранитьИПодтвердить" id="144">
+									<Type>UsualButton</Type>
+									<CommandName>Form.Command.СохранитьИПодтвердить</CommandName>
+									<ExtendedTooltip name="СохранитьИПодтвердитьРасширеннаяПодсказка" id="145"/>
+								</Button>
+								<Button name="Сохранить" id="146">
+									<Type>UsualButton</Type>
+									<CommandName>Form.Command.Сохранить</CommandName>
+									<ExtendedTooltip name="СохранитьРасширеннаяПодсказка" id="147"/>
+								</Button>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.АвтоматическаяПроверкаТестов</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+		<Attribute name="СписокПользователей" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Список пользователей</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:DynamicList</v8:Type>
+			</Type>
+			<UseAlways>
+				<Field>СписокПользователей.Тестирование</Field>
+			</UseAlways>
+			<Settings xsi:type="DynamicList">
+				<ManualQuery>true</ManualQuery>
+				<DynamicDataRead>false</DynamicDataRead>
+				<QueryText>ВЫБРАТЬ
+	РезультатыТестирования.Период КАК Период,
+	РезультатыТестирования.Сотрудник КАК Сотрудник,
+	РезультатыТестирования.ТестНаМоментПрохождения КАК Тест,
+	РезультатыТестирования.БлокВопросов КАК БлокВопросов,
+	РезультатыТестирования.КоличествоВерныхОтветов КАК ВерныхОтветов,
+	РезультатыТестирования.ВсегоВопросов КАК ВсегоВопросов,
+	РезультатыТестирования.Тестирование КАК Тестирование,
+	РезультатыТестирования.Тестирование.Подтвержден КАК ТестированиеПодтвержден
+ИЗ
+	РегистрСведений.РезультатыТестирования КАК РезультатыТестирования</QueryText>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Сотрудник</dcssch:dataPath>
+					<dcssch:field>Сотрудник</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Тест</dcssch:dataPath>
+					<dcssch:field>Тест</dcssch:field>
+					<dcssch:title xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Тест</v8:content>
+						</v8:item>
+					</dcssch:title>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>БлокВопросов</dcssch:dataPath>
+					<dcssch:field>БлокВопросов</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ВерныхОтветов</dcssch:dataPath>
+					<dcssch:field>ВерныхОтветов</dcssch:field>
+					<dcssch:title xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Верных ответов</v8:content>
+						</v8:item>
+					</dcssch:title>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ВсегоВопросов</dcssch:dataPath>
+					<dcssch:field>ВсегоВопросов</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Тестирование</dcssch:dataPath>
+					<dcssch:field>Тестирование</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ТестированиеПодтвержден</dcssch:dataPath>
+					<dcssch:field>ТестированиеПодтвержден</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Период</dcssch:dataPath>
+					<dcssch:field>Период</dcssch:field>
+				</Field>
+				<ListSettings>
+					<dcsset:filter>
+						<dcsset:item xsi:type="dcsset:FilterItemComparison">
+							<dcsset:use>false</dcsset:use>
+							<dcsset:left xsi:type="dcscor:Field">Сотрудник</dcsset:left>
+							<dcsset:comparisonType>Equal</dcsset:comparisonType>
+							<dcsset:userSettingID>abe304dc-7b06-437e-873d-fd5fcc236206</dcsset:userSettingID>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:FilterItemComparison">
+							<dcsset:use>false</dcsset:use>
+							<dcsset:left xsi:type="dcscor:Field">Тест</dcsset:left>
+							<dcsset:comparisonType>Equal</dcsset:comparisonType>
+							<dcsset:userSettingID>27e22b64-c056-42ee-9fd2-1dadd0fc0c7e</dcsset:userSettingID>
+						</dcsset:item>
+					</dcsset:filter>
+					<dcsset:order>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>88619765-ccb3-46c6-ac52-38e9c992ebd4</dcsset:userSettingID>
+					</dcsset:order>
+					<dcsset:conditionalAppearance>
+						<dcsset:item>
+							<dcsset:selection>
+								<dcsset:item>
+									<dcsset:field>Период</dcsset:field>
+								</dcsset:item>
+							</dcsset:selection>
+							<dcsset:filter/>
+							<dcsset:appearance>
+								<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+									<dcscor:parameter>Формат</dcscor:parameter>
+									<dcscor:value xsi:type="xs:string">ДФ=dd.MM.yyyy</dcscor:value>
+								</dcscor:item>
+							</dcsset:appearance>
+						</dcsset:item>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>b75fecce-942b-4aed-abc9-e6a02e460fb3</dcsset:userSettingID>
+					</dcsset:conditionalAppearance>
+					<dcsset:itemsViewMode>Normal</dcsset:itemsViewMode>
+					<dcsset:itemsUserSettingID>911b6018-f537-43e8-a417-da56b22f9aec</dcsset:itemsUserSettingID>
+				</ListSettings>
+			</Settings>
+		</Attribute>
+		<Attribute name="ВопросыСРучнымВводом" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Вопросы с ручным вводом</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="Вопрос" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Вопрос</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Вопросы</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ТекстВопроса" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Текст вопроса</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ТипВопроса" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Тип вопроса</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.ТипыВопросов</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ОтветGigaChat" id="4">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Ответ giga chat</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ОтветПользователя" id="5">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Ответ пользователя</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Результат" id="6">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Результат</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="ВопросыСВыбором" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Вопросы с выбором</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="Вопрос" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Вопрос</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Вопросы</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ТекстВопроса" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Текст вопроса</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ТипВопроса" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Тип вопроса</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.ТипыВопросов</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ОтветПользователя" id="4">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Ответ пользователя</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Результат" id="5">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Результат</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="Сохранить" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сохранить</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сохранить</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>Сохранить</Action>
+			<ModifiesSavedData>true</ModifiesSavedData>
+		</Command>
+		<Command name="СохранитьИПодтвердить" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сохранить и подтвердить</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сохранить и подтвердить</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>СохранитьИПодтвердить</Action>
+			<ModifiesSavedData>true</ModifiesSavedData>
+		</Command>
+		<Command name="ПроверитьСПомощьюGigaChat" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Проверить с помощью giga chat</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Проверить с помощью giga chat</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>Проверить</Action>
+			<ModifiesSavedData>true</ModifiesSavedData>
+		</Command>
+	</Commands>
+</Form>

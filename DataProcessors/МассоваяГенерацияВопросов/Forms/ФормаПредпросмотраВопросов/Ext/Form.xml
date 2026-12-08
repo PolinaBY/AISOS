@@ -1,0 +1,355 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<ChildItems>
+			<Button name="ФормаСнятьОтметкиВсе" id="28">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.СнятьОтметкиВсе</CommandName>
+				<Picture>
+					<xr:Ref>StdPicture.UncheckAll</xr:Ref>
+					<xr:LoadTransparent>true</xr:LoadTransparent>
+				</Picture>
+				<ExtendedTooltip name="ФормаСнятьОтметкиВсеРасширеннаяПодсказка" id="29"/>
+			</Button>
+			<Button name="ФормаОтметитьВсе" id="30">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.ОтметитьВсе</CommandName>
+				<Picture>
+					<xr:Ref>StdPicture.CheckAll</xr:Ref>
+					<xr:LoadTransparent>true</xr:LoadTransparent>
+				</Picture>
+				<ExtendedTooltip name="ФормаОтметитьВсеРасширеннаяПодсказка" id="31"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="ГруппаРезультат" id="35">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа результат</v8:content>
+				</v8:item>
+			</Title>
+			<Group>AlwaysHorizontal</Group>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаРезультатРасширеннаяПодсказка" id="36"/>
+			<ChildItems>
+				<Table name="Вопросы" id="1">
+					<Representation>List</Representation>
+					<CommandBarLocation>None</CommandBarLocation>
+					<HorizontalLines>false</HorizontalLines>
+					<VerticalLines>false</VerticalLines>
+					<AutoInsertNewRow>true</AutoInsertNewRow>
+					<EnableStartDrag>true</EnableStartDrag>
+					<EnableDrag>true</EnableDrag>
+					<DataPath>Вопросы</DataPath>
+					<RowFilter xsi:nil="true"/>
+					<ContextMenu name="ВопросыКонтекстноеМеню" id="3"/>
+					<AutoCommandBar name="ВопросыКоманднаяПанель" id="2"/>
+					<ExtendedTooltip name="ВопросыРасширеннаяПодсказка" id="4"/>
+					<SearchStringAddition name="ВопросыСтрокаПоиска" id="5">
+						<AdditionSource>
+							<Item>Вопросы</Item>
+							<Type>SearchStringRepresentation</Type>
+						</AdditionSource>
+						<ContextMenu name="ВопросыСтрокаПоискаКонтекстноеМеню" id="6"/>
+						<ExtendedTooltip name="ВопросыСтрокаПоискаРасширеннаяПодсказка" id="7"/>
+					</SearchStringAddition>
+					<ViewStatusAddition name="ВопросыСостояниеПросмотра" id="11">
+						<AdditionSource>
+							<Item>Вопросы</Item>
+							<Type>ViewStatusRepresentation</Type>
+						</AdditionSource>
+						<ContextMenu name="ВопросыСостояниеПросмотраКонтекстноеМеню" id="12"/>
+						<ExtendedTooltip name="ВопросыСостояниеПросмотраРасширеннаяПодсказка" id="13"/>
+					</ViewStatusAddition>
+					<SearchControlAddition name="ВопросыУправлениеПоиском" id="8">
+						<AdditionSource>
+							<Item>Вопросы</Item>
+							<Type>SearchControl</Type>
+						</AdditionSource>
+						<ContextMenu name="ВопросыУправлениеПоискомКонтекстноеМеню" id="9"/>
+						<ExtendedTooltip name="ВопросыУправлениеПоискомРасширеннаяПодсказка" id="10"/>
+					</SearchControlAddition>
+					<Events>
+						<Event name="OnActivateRow">ВопросыПриАктивизацииСтроки</Event>
+					</Events>
+					<ChildItems>
+						<InputField name="ВопросыТекстВопроса" id="14">
+							<DataPath>Вопросы.ТекстВопроса</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ВопросыТекстВопросаКонтекстноеМеню" id="15"/>
+							<ExtendedTooltip name="ВопросыТекстВопросаРасширеннаяПодсказка" id="16"/>
+							<Events>
+								<Event name="TextEditEnd">ВопросыТекстВопросаОкончаниеВводаТекста</Event>
+							</Events>
+						</InputField>
+						<CheckBoxField name="ВопросыВыбрать" id="17">
+							<DataPath>Вопросы.Выбрать</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="ВопросыВыбратьКонтекстноеМеню" id="18"/>
+							<ExtendedTooltip name="ВопросыВыбратьРасширеннаяПодсказка" id="19"/>
+						</CheckBoxField>
+						<InputField name="ВопросыРезультат" id="32">
+							<DataPath>Вопросы.Результат</DataPath>
+							<Visible>false</Visible>
+							<EditMode>EnterOnInput</EditMode>
+							<TypeDomainEnabled>false</TypeDomainEnabled>
+							<ContextMenu name="ВопросыРезультатКонтекстноеМеню" id="33"/>
+							<ExtendedTooltip name="ВопросыРезультатРасширеннаяПодсказка" id="34"/>
+						</InputField>
+					</ChildItems>
+				</Table>
+				<Table name="Ответы" id="37">
+					<Representation>List</Representation>
+					<CommandBarLocation>None</CommandBarLocation>
+					<HorizontalLines>false</HorizontalLines>
+					<VerticalLines>false</VerticalLines>
+					<AutoInsertNewRow>true</AutoInsertNewRow>
+					<EnableStartDrag>true</EnableStartDrag>
+					<EnableDrag>true</EnableDrag>
+					<DataPath>Ответы</DataPath>
+					<RowFilter xsi:nil="true"/>
+					<ContextMenu name="ОтветыКонтекстноеМеню" id="39"/>
+					<AutoCommandBar name="ОтветыКоманднаяПанель" id="38"/>
+					<ExtendedTooltip name="ОтветыРасширеннаяПодсказка" id="40"/>
+					<SearchStringAddition name="ОтветыСтрокаПоиска" id="41">
+						<AdditionSource>
+							<Item>Ответы</Item>
+							<Type>SearchStringRepresentation</Type>
+						</AdditionSource>
+						<ContextMenu name="ОтветыСтрокаПоискаКонтекстноеМеню" id="42"/>
+						<ExtendedTooltip name="ОтветыСтрокаПоискаРасширеннаяПодсказка" id="43"/>
+					</SearchStringAddition>
+					<ViewStatusAddition name="ОтветыСостояниеПросмотра" id="47">
+						<AdditionSource>
+							<Item>Ответы</Item>
+							<Type>ViewStatusRepresentation</Type>
+						</AdditionSource>
+						<ContextMenu name="ОтветыСостояниеПросмотраКонтекстноеМеню" id="48"/>
+						<ExtendedTooltip name="ОтветыСостояниеПросмотраРасширеннаяПодсказка" id="49"/>
+					</ViewStatusAddition>
+					<SearchControlAddition name="ОтветыУправлениеПоиском" id="44">
+						<AdditionSource>
+							<Item>Ответы</Item>
+							<Type>SearchControl</Type>
+						</AdditionSource>
+						<ContextMenu name="ОтветыУправлениеПоискомКонтекстноеМеню" id="45"/>
+						<ExtendedTooltip name="ОтветыУправлениеПоискомРасширеннаяПодсказка" id="46"/>
+					</SearchControlAddition>
+					<ChildItems>
+						<InputField name="ОтветыТекст" id="50">
+							<DataPath>Ответы.Текст</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ОтветыТекстКонтекстноеМеню" id="51"/>
+							<ExtendedTooltip name="ОтветыТекстРасширеннаяПодсказка" id="52"/>
+							<Events>
+								<Event name="TextEditEnd">ОтветыТекстОкончаниеВводаТекста</Event>
+							</Events>
+						</InputField>
+						<CheckBoxField name="ОтветыВерный" id="53">
+							<DataPath>Ответы.Верный</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="ОтветыВерныйКонтекстноеМеню" id="54"/>
+							<ExtendedTooltip name="ОтветыВерныйРасширеннаяПодсказка" id="55"/>
+						</CheckBoxField>
+					</ChildItems>
+				</Table>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаКнопок" id="26">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа кнопок</v8:content>
+				</v8:item>
+			</Title>
+			<GroupHorizontalAlign>Right</GroupHorizontalAlign>
+			<Group>AlwaysHorizontal</Group>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаКнопокРасширеннаяПодсказка" id="27"/>
+			<ChildItems>
+				<Button name="Отменить" id="20">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.Отменить</CommandName>
+					<ExtendedTooltip name="ОтменитьРасширеннаяПодсказка" id="21"/>
+				</Button>
+				<Button name="Сохранить" id="22">
+					<Type>UsualButton</Type>
+					<DefaultButton>true</DefaultButton>
+					<CommandName>Form.Command.Сохранить</CommandName>
+					<ExtendedTooltip name="СохранитьРасширеннаяПодсказка" id="23"/>
+				</Button>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Вопросы" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Вопросы</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="ТекстВопроса" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Текст вопроса</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Выбрать" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Выбрать</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Результат" id="8">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Результат</v8:content>
+						</v8:item>
+					</Title>
+					<Type/>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="БлокВопросов" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Блок вопросов</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.БлокиВопросов</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ТипВопроса" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Тип вопроса</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.ТипыВопросов</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="Ответы" id="9">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Ответы</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="Текст" id="10">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Текст</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Верный" id="11">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Верный</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="Сохранить" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сохранить</v8:content>
+				</v8:item>
+			</Title>
+			<Action>Сохранить</Action>
+		</Command>
+		<Command name="Отменить" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отменить</v8:content>
+				</v8:item>
+			</Title>
+			<Action>Отменить</Action>
+		</Command>
+		<Command name="ОтметитьВсе" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отметить все</v8:content>
+				</v8:item>
+			</Title>
+			<Action>ДобавитьВсе</Action>
+		</Command>
+		<Command name="СнятьОтметкиВсе" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Снять отметки все</v8:content>
+				</v8:item>
+			</Title>
+			<Action>СнятьВсе</Action>
+		</Command>
+	</Commands>
+	<Parameters>
+		<Parameter name="МассивВопросов">
+			<Type/>
+		</Parameter>
+		<Parameter name="БлокВопросов">
+			<Type>
+				<v8:Type>cfg:CatalogRef.БлокиВопросов</v8:Type>
+			</Type>
+		</Parameter>
+		<Parameter name="ТипВопроса">
+			<Type>
+				<v8:Type>cfg:CatalogRef.ТипыВопросов</v8:Type>
+			</Type>
+		</Parameter>
+	</Parameters>
+</Form>

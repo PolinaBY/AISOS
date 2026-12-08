@@ -701,6 +701,8 @@
 		<Metadata name="CommonForm.ФормаОтчета" id="9d6d77a9-1f55-4162-93a5-14bb3f3febaf" configVersion="99bc93a0212d0040bf6470b3f77de86800000000"/>
 		<Metadata name="CommonForm.ФормаОтчета.Form" id="9d6d77a9-1f55-4162-93a5-14bb3f3febaf.0" configVersion="07649ce1c8312040aafaa76eab09b18400000000"/>
 		<Metadata name="CommonForm.ФормаОтчета.Help" id="9d6d77a9-1f55-4162-93a5-14bb3f3febaf.1" configVersion="13e14b4721b1834f8d4e9279912a7b0d00000000"/>
+		<Metadata name="CommonModule.GigaChatРаботаВызовСервера" id="d972bdb0-4212-423a-9a47-3e06a4f6eb91" configVersion="429343103b13a149a49f5ef979df3de300000000"/>
+		<Metadata name="CommonModule.GigaChatРаботаВызовСервера.Module" id="d972bdb0-4212-423a-9a47-3e06a4f6eb91.0" configVersion="c56a38e140a8a342b47cc1b0144bcaea00000000"/>
 		<Metadata name="CommonModule.АдминистрированиеКластера" id="fa548f02-82e0-4897-89e8-0618ebf16919" configVersion="b0e1d5fc25f6974ca0c8f7895453753300000000"/>
 		<Metadata name="CommonModule.АдминистрированиеКластера.Module" id="fa548f02-82e0-4897-89e8-0618ebf16919.0" configVersion="86ac5db807c6c8418e3a27b04ba6cb8f00000000"/>
 		<Metadata name="CommonModule.АдминистрированиеКластераCOM" id="8c28a5b0-517f-48fe-9bde-5e611c319413" configVersion="68158834e1ca0c47b4af520b0f4fc97600000000"/>
@@ -1541,7 +1543,7 @@
 		<Metadata name="CommonPicture.ЭлектронноеПисьмо.Picture" id="f64de21f-5a7c-4a1a-a929-07fc53049f6c.0" configVersion="92c58f00a9132e408ef6cca7f198c28600000000"/>
 		<Metadata name="CommonTemplate.ПолучениеДереваОбработчиковОбновления" id="88b879b7-1bb3-4478-b569-35bdb5c56939" configVersion="58ab49b14805fc49b66688357b97d94200000000"/>
 		<Metadata name="CommonTemplate.ПолучениеДереваОбработчиковОбновления.Template" id="88b879b7-1bb3-4478-b569-35bdb5c56939.0" configVersion="5001b07493c528468ca2aef75307465c00000000"/>
-		<Metadata name="Configuration.ИнтеллектуальнаяСистемаТестированияИОбучения" id="e8424389-f100-4142-bad2-1b2826fcd42b" configVersion="a9d40944916e6144a061d03a9d57b7bb00000000"/>
+		<Metadata name="Configuration.ИнтеллектуальнаяСистемаТестированияИОбучения" id="e8424389-f100-4142-bad2-1b2826fcd42b" configVersion="e09e123440639f4eba620f42375f5ba100000000"/>
 		<Metadata name="Configuration.ИнтеллектуальнаяСистемаТестированияИОбучения.ClientApplicationInterface" id="ce8d515a-cd51-4f4a-a1fc-14dd9d0a766c.b" configVersion="ce18a3474fbdc24884b92d5148cb1a7c00000000"/>
 		<Metadata name="Configuration.ИнтеллектуальнаяСистемаТестированияИОбучения.CommandInterface" id="ce8d515a-cd51-4f4a-a1fc-14dd9d0a766c.a" configVersion="ec5353f2137be646a61c0a55cd5ed67c00000000"/>
 		<Metadata name="Configuration.ИнтеллектуальнаяСистемаТестированияИОбучения.ExternalConnectionModule" id="ce8d515a-cd51-4f4a-a1fc-14dd9d0a766c.5" configVersion="4c1093a6a606ed42b3eb46a011e18a9b00000000"/>
@@ -1613,6 +1615,26 @@
 		<Metadata name="Constant.УдалитьНастройкиВходаПользователей" id="766c9bee-b0fc-4a7f-b88e-cd8c4aad73b8" configVersion="41836eb1ff726d4b86ea9deb0323709e00000000"/>
 		<Metadata name="Constant.УдалитьНастройкиВходаПользователей.ManagerModule" id="766c9bee-b0fc-4a7f-b88e-cd8c4aad73b8.1" configVersion="8a3394fab45e1f4ca2446b8d1bc4e0c900000000"/>
 		<Metadata name="Constant.УдалитьНастройкиВходаПользователей.ValueManagerModule" id="766c9bee-b0fc-4a7f-b88e-cd8c4aad73b8.0" configVersion="e32d07eb986d4a40b87dd05a0e7b407100000000"/>
+		<Metadata name="DataProcessor.АвтоматическаяПроверкаТестов" id="cde8e8ba-b78c-4fb6-a7a4-6c4c048a1fbc" configVersion="210267e3d8fd0c45916b56c2b9ec1c2500000000"/>
+		<Metadata name="DataProcessor.АвтоматическаяПроверкаТестов.Form.НастройкиПользователей" id="282650e7-df78-4f15-a863-ebf367011947" configVersion="cbf9a28796485147817aad8ff94e4f4600000000"/>
+		<Metadata name="DataProcessor.АвтоматическаяПроверкаТестов.Form.НастройкиПользователей.Form" id="282650e7-df78-4f15-a863-ebf367011947.0" configVersion="1c27360daef29c4a8b038bcea4b074f800000000"/>
+		<Metadata name="DataProcessor.АвтоматическаяПроверкаТестов.Form.НастройкиПользователей.Help" id="282650e7-df78-4f15-a863-ebf367011947.1" configVersion="562971ac1a7c814cbeb41be6923f47fc00000000"/>
+		<Metadata name="DataProcessor.АвтоматическаяПроверкаТестов.Form.Форма" id="e04e8ead-5ca1-4601-a413-41c619c0d23c" configVersion="6f8091f91bcabf42b8bc0a37af59328f00000000"/>
+		<Metadata name="DataProcessor.АвтоматическаяПроверкаТестов.Form.Форма.Form" id="e04e8ead-5ca1-4601-a413-41c619c0d23c.0" configVersion="b030feea47b1b6468dd462ae19c8ed9700000000"/>
+		<Metadata name="DataProcessor.АвтоматическаяПроверкаТестов.Form.Форма.Help" id="e04e8ead-5ca1-4601-a413-41c619c0d23c.1" configVersion="abd4b048f14d9142909bcf21d83ff2e900000000"/>
+		<Metadata name="DataProcessor.АвтоматическаяПроверкаТестов.Help" id="cde8e8ba-b78c-4fb6-a7a4-6c4c048a1fbc.1" configVersion="df0f4620e33c68408944698191d6943000000000"/>
+		<Metadata name="DataProcessor.АвтоматическаяПроверкаТестов.ManagerModule" id="cde8e8ba-b78c-4fb6-a7a4-6c4c048a1fbc.2" configVersion="b49fa7614f959e44842f666a268f8b6b00000000"/>
+		<Metadata name="DataProcessor.АвтоматическаяПроверкаТестов.ObjectModule" id="cde8e8ba-b78c-4fb6-a7a4-6c4c048a1fbc.0" configVersion="0bd4558d165ff345adce9d8804849c4100000000"/>
+		<Metadata name="DataProcessor.ГенерацияТестовИзФайла" id="95a02d5a-8077-4e8c-b533-41aea64e5256" configVersion="cb04680af76b684ea2fedec42b97a8a600000000"/>
+		<Metadata name="DataProcessor.ГенерацияТестовИзФайла.Form.Форма" id="110df6c0-c921-416f-80b3-7432efe02eda" configVersion="43003aee76fc4043b127cb80d03e3a7000000000"/>
+		<Metadata name="DataProcessor.ГенерацияТестовИзФайла.Form.Форма.Form" id="110df6c0-c921-416f-80b3-7432efe02eda.0" configVersion="f438576d7483884bb9c15fb35274ace100000000"/>
+		<Metadata name="DataProcessor.ГенерацияТестовИзФайла.Form.Форма.Help" id="110df6c0-c921-416f-80b3-7432efe02eda.1" configVersion="ad4b613e97fea8419e82f48295de291a00000000"/>
+		<Metadata name="DataProcessor.ГенерацияТестовИзФайла.Form.ФормаПредпросмотраТеста" id="36bc7c1a-9c7d-4eee-81fd-c7ed8231ec3b" configVersion="dabdb81fc517fe409c6f8d43c1aa4e6200000000"/>
+		<Metadata name="DataProcessor.ГенерацияТестовИзФайла.Form.ФормаПредпросмотраТеста.Form" id="36bc7c1a-9c7d-4eee-81fd-c7ed8231ec3b.0" configVersion="7b7d418a4ec92d47933389ca2aa2c55e00000000"/>
+		<Metadata name="DataProcessor.ГенерацияТестовИзФайла.Form.ФормаПредпросмотраТеста.Help" id="36bc7c1a-9c7d-4eee-81fd-c7ed8231ec3b.1" configVersion="45341847698d51439274bbf99607f09c00000000"/>
+		<Metadata name="DataProcessor.ГенерацияТестовИзФайла.Help" id="95a02d5a-8077-4e8c-b533-41aea64e5256.1" configVersion="5f67cd9da9bed64c9124bdbbbb76f08500000000"/>
+		<Metadata name="DataProcessor.ГенерацияТестовИзФайла.ManagerModule" id="95a02d5a-8077-4e8c-b533-41aea64e5256.2" configVersion="cad1964775b23e4094bbef3c4009fc8d00000000"/>
+		<Metadata name="DataProcessor.ГенерацияТестовИзФайла.ObjectModule" id="95a02d5a-8077-4e8c-b533-41aea64e5256.0" configVersion="65512a8553bc9a4890cbbbcd3d3bb60300000000"/>
 		<Metadata name="DataProcessor.ЖурналРегистрации" id="f480ac52-e2f1-4ed0-a0b1-20a622f77302" configVersion="81b76ba2936bf74eaa5a3642cd78307c00000000">
 			<Metadata name="DataProcessor.ЖурналРегистрации.Command.ЖурналДоступаКДанным" id="88f34f9f-121b-43e2-9280-ec2b414681ad"/>
 			<Metadata name="DataProcessor.ЖурналРегистрации.Command.ЖурналРегистрации" id="c264441d-4805-4968-baa2-37b8970049c7"/>
@@ -1657,6 +1679,16 @@
 		<Metadata name="DataProcessor.КонструкторФормул.Help" id="7be6194f-025d-4a04-891b-0e30b7030b8f.1" configVersion="c25cb9af2bbc8c49bf6b00cb99d0330400000000"/>
 		<Metadata name="DataProcessor.КонструкторФормул.ManagerModule" id="7be6194f-025d-4a04-891b-0e30b7030b8f.2" configVersion="0e898d0ddf03f6438aebb7354072412500000000"/>
 		<Metadata name="DataProcessor.КонструкторФормул.ObjectModule" id="7be6194f-025d-4a04-891b-0e30b7030b8f.0" configVersion="5b416c1b77c99842b4e74ba9116ca7a700000000"/>
+		<Metadata name="DataProcessor.МассоваяГенерацияВопросов" id="f1f4e759-c9c4-41c8-a6b0-53334cae99f1" configVersion="21b2b995d3d4994da0e4f4c55666c47500000000"/>
+		<Metadata name="DataProcessor.МассоваяГенерацияВопросов.Form.Форма" id="29aab2e8-f029-49bd-a57d-38b6ddfcc449" configVersion="e4e2e0b8d473a24cb65ba73dd957024300000000"/>
+		<Metadata name="DataProcessor.МассоваяГенерацияВопросов.Form.Форма.Form" id="29aab2e8-f029-49bd-a57d-38b6ddfcc449.0" configVersion="e119ff2d9360434a9fb9ad6573c0fa1200000000"/>
+		<Metadata name="DataProcessor.МассоваяГенерацияВопросов.Form.Форма.Help" id="29aab2e8-f029-49bd-a57d-38b6ddfcc449.1" configVersion="7b9f89bdb1cb2548afd785ab39706adc00000000"/>
+		<Metadata name="DataProcessor.МассоваяГенерацияВопросов.Form.ФормаПредпросмотраВопросов" id="4b6b000f-7d37-4f10-a579-33145d8e364d" configVersion="ad25d9a3957feb48b85535bed0a1640900000000"/>
+		<Metadata name="DataProcessor.МассоваяГенерацияВопросов.Form.ФормаПредпросмотраВопросов.Form" id="4b6b000f-7d37-4f10-a579-33145d8e364d.0" configVersion="34840dff3ba07249a9506e47c504c6d200000000"/>
+		<Metadata name="DataProcessor.МассоваяГенерацияВопросов.Form.ФормаПредпросмотраВопросов.Help" id="4b6b000f-7d37-4f10-a579-33145d8e364d.1" configVersion="27513a80e535364d8c87e65d2d22cdcd00000000"/>
+		<Metadata name="DataProcessor.МассоваяГенерацияВопросов.Help" id="f1f4e759-c9c4-41c8-a6b0-53334cae99f1.1" configVersion="da7b027fa58ce944a2b69e981fd150d300000000"/>
+		<Metadata name="DataProcessor.МассоваяГенерацияВопросов.ManagerModule" id="f1f4e759-c9c4-41c8-a6b0-53334cae99f1.2" configVersion="dc907c3eeeddf845bfc1405c994f29de00000000"/>
+		<Metadata name="DataProcessor.МассоваяГенерацияВопросов.ObjectModule" id="f1f4e759-c9c4-41c8-a6b0-53334cae99f1.0" configVersion="2a688c9d3869e3449a3a9f3effe9411500000000"/>
 		<Metadata name="DataProcessor.НазначениеТестовСотрудникам" id="81864203-4001-48b7-8dbb-a3a7a0bde6ea" configVersion="e8027bf50018be4791101ff95eed097900000000"/>
 		<Metadata name="DataProcessor.НазначениеТестовСотрудникам.Form.Форма" id="508f7d49-e1d3-439e-8825-c5687e3b842f" configVersion="cd51f6823f04b04a9de9319f9b91139100000000"/>
 		<Metadata name="DataProcessor.НазначениеТестовСотрудникам.Form.Форма.Form" id="508f7d49-e1d3-439e-8825-c5687e3b842f.0" configVersion="24a48e2fe20387459375e2948f89b55c00000000"/>
@@ -3032,7 +3064,7 @@
 		<Metadata name="Subsystem.НСИ" id="30265ad6-a32f-479f-b9ac-068196358dfd" configVersion="030520b0d1a814439d2789ba2279e3ae00000000"/>
 		<Metadata name="Subsystem.НСИ.CommandInterface" id="30265ad6-a32f-479f-b9ac-068196358dfd.1" configVersion="480b4d26d1014245bea735a8100f65c900000000"/>
 		<Metadata name="Subsystem.НСИ.Help" id="30265ad6-a32f-479f-b9ac-068196358dfd.0" configVersion="f87ace9d716ec44a803b3cb6a412580b00000000"/>
-		<Metadata name="Subsystem.РезультатыИАналитика" id="1e8478ee-da8d-4ac1-9b1b-ec2b4c0424c5" configVersion="2b9b451a3712324199de169deac1af9400000000"/>
+		<Metadata name="Subsystem.РезультатыИАналитика" id="1e8478ee-da8d-4ac1-9b1b-ec2b4c0424c5" configVersion="b495fa56642311428ba4319c34124ecb00000000"/>
 		<Metadata name="Subsystem.РезультатыИАналитика.CommandInterface" id="1e8478ee-da8d-4ac1-9b1b-ec2b4c0424c5.1" configVersion="d3bfd14bce0a68499012622d6821c11800000000"/>
 		<Metadata name="Subsystem.РезультатыИАналитика.Help" id="1e8478ee-da8d-4ac1-9b1b-ec2b4c0424c5.0" configVersion="dbddc2cab286c444aca4f8f3a5a4550500000000"/>
 		<Metadata name="Subsystem.СтандартныеПодсистемы" id="0421b67e-ed26-491d-ab98-ec59002ed4ce" configVersion="a6e6883da0bc9d49bbb71bed92a2299e00000000"/>
@@ -3050,7 +3082,7 @@
 		<Metadata name="Subsystem.СтандартныеПодсистемы.Subsystem.УправлениеДоступом.Help" id="1514eaff-faea-4d82-9465-d0d5292bb31d.0" configVersion="2e539239299d574c905f64d99dff9a2b00000000"/>
 		<Metadata name="Subsystem.Тестирование" id="3fa6f954-c81f-40bf-917b-276303e0d8c0" configVersion="41925ef49e86d247aa36384c63474ca000000000"/>
 		<Metadata name="Subsystem.Тестирование.Help" id="3fa6f954-c81f-40bf-917b-276303e0d8c0.0" configVersion="538128eda7d98041b28b33a64ffe4ea000000000"/>
-		<Metadata name="Subsystem.УправлениеТестами" id="6825aa2c-fb0c-45af-b7a3-24ddbce0edf8" configVersion="7a7331f107c8814f8b6d9da802ae6e4600000000"/>
+		<Metadata name="Subsystem.УправлениеТестами" id="6825aa2c-fb0c-45af-b7a3-24ddbce0edf8" configVersion="69651abd69728249b789860890a3930c00000000"/>
 		<Metadata name="Subsystem.УправлениеТестами.CommandInterface" id="6825aa2c-fb0c-45af-b7a3-24ddbce0edf8.1" configVersion="fb29347a804df043afafe609174242d700000000"/>
 		<Metadata name="Subsystem.УправлениеТестами.Help" id="6825aa2c-fb0c-45af-b7a3-24ddbce0edf8.0" configVersion="0de73eac0e1b0f41a767803e0cd11dd400000000"/>
 		<Metadata name="WebService.InterfaceVersion" id="a4ed8b24-bd23-45a7-9f34-61b25b91d0c6" configVersion="73ea8cbcd2ec654abfd34e4b258cdb4c00000000">
