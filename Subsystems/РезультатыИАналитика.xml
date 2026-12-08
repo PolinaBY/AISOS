@@ -24,8 +24,8 @@
 				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.РезультатыТестирования</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Document.Тестирование</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">DataProcessor.СтатистикаПрохожденияТестов</xr:Item>
-				<xr:Item xsi:type="xr:MDObjectRef">b3519c8d-46f7-4c17-9763-8f42abaa1db7</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Report.АнализРезультатов</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">DataProcessor.АвтоматическаяПроверкаТестов</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects/>

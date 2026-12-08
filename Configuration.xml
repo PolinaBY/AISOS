@@ -738,6 +738,7 @@
 			<Role>ЧтениеТестов</Role>
 			<Role>ЧтениеТестовСотрудников</Role>
 			<CommonTemplate>ПолучениеДереваОбработчиковОбновления</CommonTemplate>
+			<CommonModule>GigaChatРаботаВызовСервера</CommonModule>
 			<CommonModule>АдминистрированиеКластера</CommonModule>
 			<CommonModule>АдминистрированиеКластераCOM</CommonModule>
 			<CommonModule>АдминистрированиеКластераCOMКлиентСервер</CommonModule>
@@ -1078,11 +1079,14 @@
 			<Report>УниверсальныйОтчет</Report>
 			<Report>УчастникиГруппДоступа</Report>
 			<Report>УчастникиГруппПользователей</Report>
+			<DataProcessor>АвтоматическаяПроверкаТестов</DataProcessor>
+			<DataProcessor>ГенерацияТестовИзФайла</DataProcessor>
 			<DataProcessor>ЖурналРегистрации</DataProcessor>
 			<DataProcessor>ИмпортВопросовИзMicrosoftExcel</DataProcessor>
 			<DataProcessor>ИнформативнаяПанельСотрудника</DataProcessor>
 			<DataProcessor>КонструкторТестов</DataProcessor>
 			<DataProcessor>КонструкторФормул</DataProcessor>
+			<DataProcessor>МассоваяГенерацияВопросов</DataProcessor>
 			<DataProcessor>НазначениеТестовСотрудникам</DataProcessor>
 			<DataProcessor>НастройкиПользователей</DataProcessor>
 			<DataProcessor>НерекомендуемаяВерсияПлатформы</DataProcessor>
